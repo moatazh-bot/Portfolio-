@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ARSI.Insight", "ARSI.Insight\ARSI.Insight.csproj", "{152781BB-5400-4D16-8560-B7A6C4D6A398}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{152781BB-5400-4D16-8560-B7A6C4D6A398}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{152781BB-5400-4D16-8560-B7A6C4D6A398}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{152781BB-5400-4D16-8560-B7A6C4D6A398}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{152781BB-5400-4D16-8560-B7A6C4D6A398}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {91EF6E48-F178-4867-8AF0-2658B2A889CE}
+	EndGlobalSection
+EndGlobal
